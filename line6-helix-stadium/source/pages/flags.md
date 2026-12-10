@@ -1,0 +1,392 @@
+ Breadcrumbs
+# [] Flags
+Flags are events that take place at a certain time during song playback—very similar to commands in the Command Center menu, except they take place automatically. A song could have just two flags (Start and End) for casual jamming with your favorite commercial tracks—or hundreds of flags, collectively automating your band or solo acts's entire live show.
+Examples include:
+-
+Selecting a specific preset at the beginning of a song (Start flag)
+-
+Switching to a different snapshot when the chorus kicks in (Preset/Snapshot or any Marker flag)
+-
+Reordering sections of a song on the fly and/or choosing which section comes next (Marker flags)
+-
+Engaging looper functions—record the guitar during the first verse and then play it back for the second verse, where you can harmonize with it (Looper flags)
+-
+Displaying the Tuner at the end of a song to start the next one and then exiting the Tuner once the next song begins (Utility > Tuner On, Tuner Off flags)
+-
+Changing the preset in an external MIDI-equipped pedal, keyboard, synth, or standalone softsynth/guitar processing software (MIDI > Bank/Prog flags)
+-
+Synchronizing Powerpoint or Keynote slides to the music (Hotkey flags)
+-
+Controlling a MIDI-equipped lighting console or MIDI-to-DMX converter (MIDI > CC flags)
+-
+Controlling video playback or lighting software (Hotkey flags)
+[[panel-content]]
+## [Song-Flag-Automation] Song Flag Automation
+Starting with Stadium Firmware version 1.3, several flag command types now behave as true automation. Showcase keeps track of your position in the song and automatically recalls the Preset, Snapshot, Ext Amp channel, MIDI PC/CC, Hotkey command, tempo, or screen, based on preceding flag(s), even if the playhead does not pass the flag’s location. This means you can jump to any part of the song and the correct sounds and settings will appear at the right time, no matter where the flags are placed.
+| |
+**Flag Type** |
+**Description**
+| |
+**Start** |
+Every song has one Start flag at the very beginning that determines the song's initial time signature and tempo. The Start flag also has the ability to recall a specific preset and snapshot.
+| |
+**End** |
+Every song has one End flag at the very end that determines the song's end location, fade out length (if any), and playback behavior for when the song ends. Moving its location trims the end time of the song.
+| |
+**Marker** |
+Used to jump to various locations in a song and for rearranging your song on the fly during performance. The flag top on the Song screen displays a small yellow pause icon when its Pause at Marker is set to "On". As with Start flags, Marker flags can recall a specific preset and snapshot. Marker flags, when renamed, will display their name on the Song screen’s ruler for reference.
+| |
+**Cycle** |
+Cycles a section of the song for repeated jamming. Cycle Start and End points can also be entered in real time by pressing Transport mode's Cycle footswitch.
+| |
+**Preset/Snap** |
+Used to automatically switch presets and/or snapshots during a song. Note that Start flags and Markers can also recall presets and/or snapshots, so these may be unnecessary.
+| |
+**Looper** |
+Used to automate looper functions within Helix Stadium itself. For example, you could place a Looper > Record flag at the beginning of the first chorus, a Looper > Stop flag at the end of the chorus, and a Looper > Play flag at the beginning of the second chorus. Playing the song will automate these functions so you could harmonize with what you played in the first chorus durning the second chorus, without pressing a single footswitch.
+| |
+**Utility** |
+A catch-all for additional functions that allow Helix Stadium to control itself, including turning the click on and off, entering and exiting the tuner or XY Controller screens, and starting and stopping the stopwatch.
+| |
+**Ext Amp** |
+Used to automatically switch external amps' channels and/or reverb. Same as Ext Amp commands except they happen automatically.
+| |
+**MIDI** |
+Transmits a MIDI message from both MIDI DIN and USB. Currently supports Bank/Program, CC, and MMC messages. Can be used to recall presets and control parameters in your external stompboxes, synths, keyboards, or with a MIDI-to-DMX converter, even lighting.
+| |
+**Hotkey** |
+Transmits a QWERTY HID command (with or without modifiers, such as Shift, Alt, and Command) via USB. Basically the same thing as a Hotkey message on the Command Center page, except it's automatically sent during song playback. Can be used to start/stop a Quicktime video, advance Powerpoint slides, or if you're really ambitious and bored, type an angry email to your boss.
+| |
+**Time** |
+Each song's Start flag determines the song's initial tempo and time signature, but additional Time flags can be added anytime the song's tempo and/or time signature changes.
+## [Flag-Controls] Flag Controls <IMG 326fef24_SongView-Flags_Annotated.png 641x444 alt='SongView-Flags_Annotated.png'> Song View with flags added
+ <IMG 66947d30_01.png 34x33 alt='Item 01'> **Cue Panel: **Below the current Song name is the Next Song indicator (below left), which shows the next song to be played. If a song or marker flag has been cued, the Cue panel appears, flashing (below right), indicating what plays when pressing Play. To dismiss the Cue panel, tap Cancel or press FS6 (Cancel). See [**Performing Songs**](/en/helix-stadium/live/performing-songs). <IMG e0e852b7_NextSongIndicator.png 638x72 alt='NextSongIndicator.png'> The Next Song indicator <IMG 1efb48a6_CuePanel_Marker.png 637x72 alt='CuePanel_Marker.png'> The Cue Panel > a marker is cued
+ <IMG 00170e95_02.png 34x33 alt='Item 2'> **Flag List Button:** Tap to open the Flag List, where you can view all the song’s current flags in one list, manage, test, rename them, and more. Please see the [**Flag List**](/en/helix-stadium/live/flag-list)** **section.
+ <IMG 05951ca5_03.png 34x33 alt='Item 3'> **Start Flag:** All songs include a Start flag, which you can set the song’s initial tempo and time signature, as well as recall a specific Stadium preset and snapshot on song start. See [**Start Flag**](/en/helix-stadium/live/flags#start-flag).
+ <IMG 8488f346_04.png 34x33 alt='Item 4'> **Flag Pole:** Flags are represented by thin colored vertical lines within the flag field. In the illustration above, a green Marker flag is selected. Turn the Lower Knob to scroll through all available flags. To scroll through all available flags of the same type (say, you want to jump to all MIDI flags), push and turn the Lower Knob.
+ <IMG d9ad8db3_05.png 34x33 alt='Item 5'> **Selected Flag:** Turn the lower knob or tap on a flag within the ruler at the top of the Track Field area to choose a flag. The selected flag appears in the ruler area. (In the image above, Marker > Verse 2 is selected.) Tap-hold the selected flag's top and drag it left or right, or use the Knobs 1 (Bar), 2 (Beat), and 3 (Tick) to move it to a new location. Tap the selected flag’s icon in the ruler to open its [**Action panel**](/en/helix-stadium/live/flags#f87a71e8-eb76-48e8-bd2b-f986446e6642).
+ <IMG 42d73932_06.png 34x33 alt='Item 6'> **Playhead:** As playback commences, the playhead (right edge of the blue-highlighted area) moves to the right, indicating the current song location. The playhead’s time position is displayed above the Inspector area ( <IMG ac49ba16_09.png 34x33 alt='Item 9'> ).
+ <IMG 4d35c102_07.png 34x33 alt='Item 7'> **Track Field:** This main field is where the song’s audio track waveforms and all flags are displayed. The ruler across the top displays bars and beats.
+-
+Tap a specific location within the flag field to jump the playhead to that time. Swipe left or right to scroll the flag field. Pinch the flag field horizontally to zoom the timeline in and out.
+-
+Audio track waveforms appear with track names to their left. The height of your added tracks automatically resizes to fill the field’s vertical space.
+ <IMG 15e650bd_08.png 34x33 alt='Item 8'> **Add Flag Button:** Tap the **Add Flag** button <IMG a385cc55_AddFlagButton.png 49x49 alt='The Add Flag button'> to add a flag—See [**Adding a Flag**](/en/helix-stadium/live/flags#adding-flag) below.
+ <IMG ac49ba16_09.png 34x33 alt='Item 9'> **Playhead Location:** Displays the playhead’s ( <IMG 42d73932_06.png 34x33 alt='Item 6'> ) time position in Bars, Beats, and Ticks.
+-
+Tap anywhere in the Playhead Location area to display the **Transport Panel**.
+ <IMG 96e2984c_10.png 34x33 alt='10.png'> **Flag Name:** The currently selected flag’s icon and name appear here. If the current flag type can be renamed, a “pencil” icon <IMG 063eed6c_FlagNameEditIcon.png 59x57 alt='FlagNameEditIcon.png'> appears to its right; tap to edit the flag’s name.
+[[panel-content]]
+**Tip:** For Marker type flags, when renamed, the Marker’s custom name is also displayed on the Song screen’s ruler for reference, as shown in image above for all Markers.
+ <IMG 267bd34d_11.png 34x33 alt='11.png'> **Flag Parameters:** The current flag’s parameters appear in the inspector. Knobs 1 ~ 3 adjust the selected flag’s time position.
+## [Adding-a-Flag] Adding a Flag
+1.
+Tap the **Add Flag** button <IMG a385cc55_AddFlagButton.png 49x49 alt='The Add Flag button'> ; flag buttons appear along the bottom of the screen (below). Press <IMG 1db33900_Button_PageL.png 47x40 alt='Left arrow page button'> **Page Left** / <IMG 5f2063fd_Button_PageR.png 47x40 alt='Right arrow page button'> **Page right** to view more flag buttons. <IMG ec054c3c_Inspector_FlagCategoryButtons.png 640x92 alt='Inspector_FlagCategoryButtons.png'> Song > Add Flag
+1.
+Tap and drag the desired flag button up to the flag field at the location you want it to occur; its parameters appear in the inspector (below). Alternatively, tap the flag button to insert it at the current location. <IMG 8111fe59_Inspector%20Marker%20Selected.png 640x125 alt='Inspector Marker Selected.png'> Song > Marker flag
+-
+Adding a Cycle flag actually creates two flags—Cycle Start and Cycle End—with a blue bar connecting them.
+-
+Tap <IMG d8fc26b3_Jump%20to%20flag%20button.png 64x27 alt='Jump to flag button'> to immediately move the Playhead’s position to the selected flag.
+-
+Tap on the Playhead location area (above the flag name) to display the Transport Panel—see [**Performing Songs**](/en/helix-stadium/live/performing-songs) for transport functions.
+## [Selecting-Flags] Selecting Flags
+1.
+From Song View, turn the Lower Knob to scroll through all available flags. Alternatively, tap the top of any flagpole in the ruler area.
+1.
+To scroll through all flags of the same type, press and turn the Lower Knob. For example, if a marker flag is currently selected, pressing and turning the Lower Knob scrolls through all Marker flags, skipping over any other flags.
+### [Flag-Action-Panel] Flag Action Panel
+Tap on a selected flag’s icon in the ruler area to open its Action Panel. Depending on the selected flag type, not all Action commands will be available.
+[[panel-content]]
+**Note:** Start and End flags do not have an Action Panel; these flag types cannot be renamed, duplicated, or cleared. <IMG f911bb73_Flag%20Action%20Panel.png 224x183 alt='Flag Action Panel.png'> The Flag Action Panel
+| |
+**Flag Action** |
+**Description**
+| |
+**Test Flag** |
+Engages the selected flag so that you can check if your parameter settings are performing the desired function.
+| |
+**Rename Flag** |
+Lets you name the flag. For example, “Verse 2” is much more meaningful than “Marker 3” and “Strymon Cloud” is more meaningful than “MIDI 7.”
+| |
+**Duplicate Flag** |
+Creates a copy of the selected flag, including all its parameter settings, in the same time location.
+| |
+**Clear Flag** |
+Clears the selected flag from the song.
+| |
+**Clear All Flags** |
+Clears all flags from the current song. (Start and End flags cannot be cleared.)
+### [Moving-a-Flag] Moving a Flag
+1.
+Select a flag and turn knobs 1-3 to move its location. Alternatively, tap the flag icon in the time ruler and drag it left or right.
+| |
+**Parameter** |
+**Description**
+| |
+**Bar** |
+Sets the flag’s bar location.
+| |
+**Beat** |
+Sets the flag’s beat location.
+| |
+**Tick** |
+Sets the flag’s tick location with a resolution of 240 ticks per beat. Press the knob to cycle quarter divisions of a beat—001, 061, 121, and 181 ticks.
+## [Flag-Types] Flag Types
+Initially, a new “empty” song already includes a **Start** and **End** type flag. The Start and End flag types are not available from the Add Flag button’s list of flag types. To follow are descriptions of the flag types available and their parameters.
+### [[mediaInline]-Start-Flag] <IMG fd76630e_StartFlag.png 51x55 alt='StartFlag.png'> Start Flag
+Every song has one Start flag at the very beginning that determines the song's initial time signature and tempo. The Start flag also has the ability to recall a specific preset and snapshot.
+[[panel-content]]
+**Tip: **Time flags can be added elsewhere in your song for any tempo or time signature changes. Click to show Start Flag settings...
+[[expand-body]]
+| |
+**Parameter** |
+**Description**
+| |
+**BPM [Whole]** |
+Sets the song’s initial tempo with .01 BPM resolution.
+| |
+**BPM [Hundredths]**
+| |
+**Time Signature [Top]** |
+Sets the song’s initial time signature.
+| |
+**Time Signature [Bottom]**
+| |
+**Count In** |
+This parameter is not currently functional. To be added in a future firmware update.
+| |
+**Song Recalls Preset** |
+Determines whether selecting a song automatically recalls the preset and/or snapshot as selected with the following parameters.
+**Note:** A preset or snapshot is only recalled when playing the song if it's not already the current preset or snapshot.
+| |
+**Setlist** |
+Selects the preset and snapshot to be loaded when the **Song Recalls Preset** switch is **on**. When set to** [Current]**, no preset or snapshot is loaded.
+| |
+**Preset**
+| |
+**Snapshot**
+### [[mediaInline]-End-Flag] <IMG fab69fae_EndFlag.png 55x56 alt='EndFlag.png'> End Flag
+Every song has one End flag at the very end that determines the song's end location, fade out length (if any), and playback behavior for when the song ends. Moving its location trims the end time of the song. Click to show End Flag settings...
+[[expand-body]]
+| |
+**Parameter** |
+**Description**
+| |
+**Fade Out** |
+Determines whether a volume fade out is applied to all audio tracks.
+| |
+**Fade Length** |
+(Grayed out if **Fade Out** is set to **off**.) Sets the fade out duration. The fade out area appears as a triangular shading on the track field.
+| |
+**End of Song** |
+Determines the behavior when the playhead reaches the End flag. An indicator icon appears on the End flag for the selected action:
+-
+ <IMG 6c11a0a9_PuaseAtEnd.png 37x34 alt='PuaseAtEnd.png'> **Pause (default):** The song pauses at the end and does nothing, maintaining the current preset or snapshot. Pressing Play then loads the next song's assigned preset/snapshot or any other flags at the very beginning of the timeline (if any) and immediately starts song playback.
+-
+ <IMG 88d0f334_PlayNext.png 39x42 alt='PlayNext.png'> **Play Next:** The next song (with any assigned preset/snapshot) starts automatically; if the last song is set to "Play Next," the playlist repeats, and Song 1 plays.
+-
+ <IMG bf2fdb9f_CueNext_Pause.png 37x44 alt='CueNext_Pause.png'> **Cue Next:** Similar to Pause at End, except it preloads the next song's preset/snapshot or any other flags at the very beginning of the timeline (if any) and waits for a play command to start playback. If the last song is set to "Cue Next," the playlist repeats, and Song 1 is cued, awaiting a Play command.
+-
+ <IMG 5e7e887a_RepeatSong.png 44x46 alt='RepeatSong.png'> **Repeat:** The current song automatically restarts from the beginning.
+-
+ <IMG 25ef1099_CueSame_Pause.png 45x43 alt='CueSame_Pause.png'> **Cue Same:** Returns to the beginning of the current song and preloads its initial preset/snapshot or any other flags at the beginning of the timeline (if any), but waits for a Play command to start playback.
+[[panel-content]]
+**Note:** The End flag’s play and preset/snapshot recall behaviors are superseded by the current **Global Settings > Songs > Select Song **and **Song Play** settings. Please review these [**Global Settings**](/en/helix-stadium/live/global-settings#globals-songs) descriptions and select the desired behaviors.
+| |
+**Gap Before Next Song** |
+(Grayed out if **End of Song** is set to **Pause**.) When **on**, places a variable, silent gap (determined by **Gap Length**) between the end of the current song and the beginning of the next song.
+| |
+**Gap Length** |
+(Grayed out if **Gap** is set to **off**.) Sets the duration of the gap.
+### [[mediaInline]-Marker-Flag] <IMG 02f16db8_Marker%20Flag%20Type.png 70x50 alt='Marker Flag Type.png'> Marker Flag
+Markers are used to jump to various locations in a song and for rearranging your song on the fly during performance. The flag top on the Song screen displays a small yellow pause icon when its Pause at Marker is set to "On." As with Start flags, Marker flags can also recall a specific preset and snapshot.
+[[panel-content]]
+**Tip:** If you rename a Marker flag (tap on the pencil icon <IMG f025be7f_Marker%20Rename%20Button.png 188x39 alt='Marker Rename Button.png'> at right of the selected Marker’s name in the Inspector), the custom name also appears on the Song screen’s ruler <IMG 5eaa9445_Marker%20Name%20-%20Ruler.png 101x57 alt='Marker Name - Ruler.png'> . This can help you more easily indicate your song parts (Verse, Chorus, Feedback Solo, etc.). Click to show Marker Flag settings...
+[[expand-body]]
+| |
+**Parameter** |
+**Description**
+| |
+**Count In** |
+This feature is not currently functional. It will be implemented in an upcoming firmware update.
+| |
+**Pause at Marker** |
+When set to **On**, playback pauses at the marker's location. When **On**, a pause icon indicator appears on the marker <IMG bef92ea8_Pause%20Icon%20Marker.png 58x65 alt='Pause Icon Marker.png'> .
+| |
+**Cycle Marker** |
+Determines whether the playback cycles between the selected marker and the next marker. (Note that there must be an additional marker flag at a later time position within the song for a cycle region to be created.)
+Tap the transport Cycle button <IMG 9d4dc025_Cycle_InAndOutSet.png 86x78 alt='Cycle label indicating In and Out points are set'> or Transport Mode FS4 while playback is within the cycle region to engage/disengage cycled playback.
+**Tip: **You can alternatively add a dedicated **Cycle flag** to create a cycled region—see the following flag type.
+| |
+**Skip Marker** |
+When set to **On**, playback skips to either the song’s next Marker flag (assuming its Skip Marker parameter is set as **Off**) or to the End flag if no later Marker flag exists. You’ll see the audio content to the right of the Marker slightly dimmed, indicating it will be skipped during playback.
+| |
+**Recalls Preset At Marker** |
+Determines whether reaching a marker automatically recalls a preset and/or snapshot. Set to **On**, then use the next 3 parameters to choose the preset/snapshot to be loaded.
+| |
+**Setlist** |
+Sets the desired Stadium Setlist, Preset, and Snapshot to be recalled.
+Turning **Recall Preset at Marker** automatically fills Knobs 6-8 with **[Current]** for the selected setlist, preset, and snapshot. If every marker's Recall Preset at Marker is enabled and set to the same preset, the preset is never reloaded. If only **Snapshot** is changed, only the snapshot of the current preset is recalled.
+| |
+**Preset**
+| |
+**Snapshot**
+### [[mediaInline]-Cycle-Flag] <IMG 29bc99aa_Cycle%20Flag%20Type.png 71x50 alt='Cycle Flag Type.png'> Cycle Flag
+Cycle flags repeat a section of the song for repeated jamming. Cycle Start and End points can also be entered in real time by pressing Transport mode's Cycle footswitch (FS4). By default, the Cycle End flag is added 8 bars later than the Cycle Start flag. You can tap on the Cycle In or Out flag in the ruler area to select it and use Knobs 1, 2, and 3, or drag the flag, to adjust its time position.
+[[panel-content]]
+**Note**: To **Clear** a Cycle flag completely from the song, tap and hold the on-screen Transport Panel’s **Cycle** button for 2 seconds, until it flashes. Or, click at the top of either the Cycle In or Out flag in the ruler area and select **Clear Flag** from the action menu. Click to show Cycle Flag settings...
+[[expand-body]]
+| |
+**Parameter** |
+**Description**
+| |
+**Cycle Count** |
+When set to **Infinite**, the Cycle loops forever, until disabled by pressing the Cycle button or Transport > Cycle footswitch. When set to a number, the Cycle loops for that number of times, after which playback continues as normal.
+| |
+**Retrigger Flags** |
+When set to **On**, any flags between the Cycle In and Cycle Out flags are retriggered during every cycle. When **Off**, any flags between the Cycle Start & End markers are triggered only during the first play cycle and ignored every subsequent cycle.
+### [[mediaInline]-Preset/Snap-Flag] <IMG 67693958_Snap-Preset%20Flag%20Type.png 70x50 alt='Snap-Preset Flag Type.png'> Preset/Snap Flag
+Preset/Snap flags are used to automatically switch presets and/or snapshots during a song. Note that Start flags and Markers can also recall presets and/or snapshots, so these may be unnecessary. Click to show Preset/Snap Flag settings...
+[[expand-body]]
+| |
+**Parameter** |
+**Description**
+| |
+**Setlist** |
+Sets the desired Stadium Setlist, Preset, and Snapshot to be recalled.
+The default **[Current]** option performs no action (the current preset or snapshot is not reloaded). If only **Snapshot** is changed from the default, the snapshot of the current preset is recalled.
+| |
+**Preset**
+| |
+**Snapshot**
+### [[mediaInline]-Looper-Flag] <IMG 5d55224d_Looper%20Flag%20Type.png 70x49 alt='Looper Flag Type.png'> Looper Flag
+Looper flags are used to automate looper functions within Helix Stadium itself. For example, you could place a Looper > Record flag at the beginning of the first chorus, a Looper > Stop flag at the end of the chorus, and a Looper > Play flag at the beginning of the second chorus. Playing the song will automate these functions, so you could harmonize with what you played in the first chorus during the second chorus, without pressing a single footswitch. Click to show Looper Flag settings...
+[[expand-body]]
+| |
+**Parameter** |
+**Description**
+| |
+**Function** |
+Selects the function to be triggered for the Looper block within the current preset. Adding a Deluxe Looper type block within the current preset is recommended.
+### [[mediaInline]-Utility-Flag] <IMG e6675b53_Utility%20Flag%20Type.png 69x50 alt='Utility Flag Type.png'> Utility Flag
+Utility flags represent a catch-all for additional functions that allow Helix Stadium to control itself, including turning the click on and off, engaging and exiting the tuner or XY Controller screens, or starting and stopping the stopwatch.
+[[panel-content]]
+**Tip:** Typically, you’ll want to add Utility flags in pairs. For example, if you add a Utility flag for **Tuner On**, add another Utility flag for **Tuner Off** at the desired later time location in your song, so that it exits from the Tuner back to the Song screen. Click to show Utility Flag settings...
+[[expand-body]]
+| |
+**Parameter** |
+**Description**
+| |
+**Function** |
+Sets the utility function to be triggered.
+### [[mediaInline]-Ext-Amp-Flag] <IMG f5e9fe0c_ExtAmp%20Flag%20Type.png 70x50 alt='ExtAmp Flag Type.png'> Ext Amp Flag
+Ext Amp flags are used to automatically switch external amps' channels and/or reverb. Same as Ext Amp commands, except they happen automatically.
+[[panel-content]]
+**Note:** Global Settings > Switches/Pedals > Control A (Tip), Control B (Ring), Control C (Tip) <IMG 36b30155_a707f221-b060-48c7-9e7b-dac0e2dac117 640x323 alt='Helix Stadium XL only'> , and/or Control D (Ring) <IMG 36b30155_a707f221-b060-48c7-9e7b-dac0e2dac117 640x323 alt='Helix Stadium XL only'> must be set to Ext Amp for Ext Amp flags to work.
+[[panel-content]]
+**Important!** Send Ext Amp commands utilize “short-to-sleeve” footswitch inputs to control channel, reverb, and/or tremolo, and have been tested with many common amplifiers. Unfortunately, this does not guarantee compatibility with all products. Depending on the channel switching jack’s circuitry, the Ext Amp function may not operate as expected. Connecting to any other input could cause permanent damage to both your amp and Helix Stadium device. If you’re unsure whether your amp has short-to-sleeve inputs, please contact the manufacturer. Click to show Ext Amp Flag settings...
+[[expand-body]]
+| |
+**Parameter** |
+**Description**
+| |
+**Select** |
+Selects the Stadium **Control** jack to which the Ext Amp switch command is routed.
+| |
+**State** |
+Selects the Open or Closed switch state message to send.
+### [[mediaInline]-MIDI-Flag] <IMG e4cb4ef0_MIDI%20Flag%20Type.png 70x50 alt='MIDI Flag Type.png'> MIDI Flag
+Transmits a MIDI message from both MIDI DIN and USB. Currently supports Bank/Program, CC, and MMC messages. Can be used to recall presets and control parameters in your external stompboxes, synths, keyboards, or with a MIDI-to-DMX converter, even lighting.
+[[panel-content]]
+**Note:** [**Global Settings > MIDI >**](/en/helix-stadium/live/global-settings) **MIDI Over USB C** must be set to “On” (the default), and the **Send MIDI PC** set to the desired port (MIDI Out, USB, or both) for Stadium to send MIDI PC messages. Click to show the MIDI Flag Settings...
+[[expand-body]]
+| |
+**Type** |
+**Parameter** |
+**Description**
+| |
+**Bank/Prog** |
+**MIDI Channel** |
+Sets the MIDI Channel on which the Bank/Prog message is sent.
+| |
+**Bank MSB (CC00)** |
+Sets the Bank “Most Significant Bit” value. If the device you want to control doesn’t respond to MSB, leave this off.
+| |
+**Bank LSB (CC32)** |
+Sets the Bank “Least Significant Bit” value. If the device you want to control doesn’t respond to LSB, leave this off.
+| |
+**Program Change** |
+Sets the Program Change number.
+| |
+**CC** |
+**MIDI Channel** |
+Sets the MIDI Channel on which the CC message is sent.
+| |
+**CC#** |
+Sets the Control Change (also commonly called “Continuous Controller”) number.
+| |
+**Value** |
+Sets the Control Change value.
+| |
+**Note** |
+**MIDI Channel** |
+Sets the MIDI Channel on which the Note message is sent.
+**A Note On message is sent, using your configured Note (C -1 to G 9), followed by a Note Off. The duration of time between the Note On and Note Off messages is determined by your Length values.**
+| |
+ / |
+**Note** |
+Sets the Note value (from C -1 to G 9).
+| |
+ / |
+**Velocity** |
+Sets the velocity of the Note.
+| |
+ / |
+**Length (Bars)** |
+Determine the time interval between the Note On message and the subsequent Note Off message (default is 10 Ticks).
+| |
+ / |
+**Length (Beats)**
+| |
+ / |
+**Length (Ticks)**
+| |
+**MMC** |
+**Message** |
+Sets MIDI Machine Control message type.
+### [[mediaInline]-Hotkey-Flag] <IMG 05919113_Hotkey%20Flag%20Type.png 71x50 alt='Hotkey Flag Type.png'> Hotkey Flag
+Hotkey flags transmit a QWERTY HID command (with or without modifiers, such as Shift, Alt, and Command) via USB. Basically the same thing as a Hotkey message on the Command Center page, except it's automatically sent during song playback. Can be used to start/stop a Quicktime video, advance Powerpoint slides, or if you have more time than common sense, type a scathing critique of Line 6 in the YouTube comment section. Click to show the Hotkey Flag Settings...
+[[expand-body]]
+| |
+**Parameter** |
+**Description**
+| |
+**Modifier 1** |
+Determines the modifiers (if any) sent with the hotkey HID message. If your hotkey doesn’t have modifiers, set all three to “None.”
+**Mac** = Command, **PC** = Alt; Modifiers are transmitted in order (1-3), followed by the Keystroke
+| |
+**Modifier 2**
+| |
+**Modifier 3**
+| |
+**Keystroke** |
+Sets the alpha, numeric, or other computer keyboard key value to be sent.
+ /
+### [[mediaInline]-Time-Flag] <IMG bea78c2c_Time%20Flag%20Type.png 70x50 alt='Time Flag Type.png'> Time Flag
+Each song's [**Start flag**](/en/helix-stadium/live/flags#start-flag) determines the song's initial tempo and time signature, but additional Time flags can be added anytime the song's tempo and/or time signature changes. Click to show the Time Flag Settings...
+[[expand-body]]
+| |
+** Parameter** |
+**Description**
+| |
+**BPM [Whole]** |
+Sets the tempo change at the Time flag’s location with .01 BPM resolution.
+| |
+**BPM [Hundredths]**
+| |
+**Time Signature [Top]** |
+Sets the time signature at the Time flag’s location.
+| |
+**Time Signature [Bottom]**
+ /

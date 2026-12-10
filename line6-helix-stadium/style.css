@@ -1,0 +1,283 @@
+/* Fonts: the online manual's theme sets headlines and text in Roboto
+   (theme-headline-font, theme-text-font); condensed headings and weights
+   follow the same-brand line6-hx-one page. */
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&family=Roboto:ital,wght@0,400;0,700;1,400&display=swap");
+
+:root {
+  --ink: #231f20;    /* body text */
+  --accent: #000;    /* the cover's ground and the online manual's header band */
+  --rule: #d1d3d4;   /* hairlines */
+  --paper: #e6e7e8;  /* Note / Tip / Important panels */
+  --muted: #6d6e71;  /* page titles */
+  --link: #215e9e;
+  --body-font: "Roboto", system-ui, sans-serif;
+  --head-font: "Roboto Condensed", "Roboto", sans-serif;
+}
+
+/* ---- structure: keep as is, restyle below the brand line ---- */
+
+*, *::before, *::after { box-sizing: border-box; }
+* { margin-top: 0; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #fff;
+  font-family: var(--body-font);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+h1, h2, h3, h4, h5, h6 { font-family: var(--head-font); line-height: 1.2; }
+
+main { margin-left: 20vw; padding-bottom: 3em; }
+footer { margin-left: 20vw; padding: 1.6em 3em; }
+
+a { color: var(--link); }
+
+img { max-width: 100%; height: auto; margin-bottom: 0.75em; }
+.topic > img, li > img, figure > img { display: block; }
+figure { margin: 0 0 1em; }
+
+/* NAV */
+#side-nav {
+  position: fixed; top: 0; left: 0;
+  width: 20vw; height: 100%;
+  overflow-y: auto;
+  background: #fff;
+  border-right: 1px solid var(--rule);
+  z-index: 5;
+}
+.nav-container { display: flex; flex-direction: column; margin: 1.5em 1em; }
+#side-nav h4, #side-nav h5 { font-weight: 400; margin-bottom: 0.45em; }
+#side-nav h4 { font-weight: 700; }
+#side-nav h5 { font-size: 0.9em; margin-left: 1em; }
+#side-nav a, #toc-mobile a { color: inherit; text-decoration: none; }
+#side-nav a:hover, #toc-mobile a:hover { text-decoration: underline; }
+
+/* SECTIONS */
+section + section { margin-top: 3em; }
+.flex-container { display: flex; padding-left: 2em; }
+/* A container has no intrinsic width: a half-container sized by its
+   content (width: auto) collapses to 0 unless it sets container-type: normal. */
+.half-container { width: 100%; padding: 0 1em; container-type: inline-size; }
+.half-container > header { column-span: all; }
+.flow > * + * { margin-bottom: 1em; }
+
+/* One .topic per heading carries the columns, so no column runs taller than
+   one topic. 63rem below = the two-column threshold of `columns: 2 30rem`. */
+.topic { columns: 2 30rem; column-gap: 3em; }
+.no-columns { columns: auto !important; }
+/* a heading stands above everything it introduces. column-span needs a
+   block-level box: a pill heading takes width: fit-content, never inline-block */
+:not(.topic-group) > .topic > .keep-together:first-child > :is(h3, h4):first-child,
+:not(.topic-group) > .topic > :is(h3, h4):first-child { column-span: all; }
+/* topics the source sets on one page share its columns, each whole in one */
+.topic-group { columns: 2 30rem; column-gap: 3em; }
+.topic-group > .topic { columns: auto; break-inside: avoid; }
+/* the right column's first heading loses its margin at the break; so does the left's */
+.topic-group > .topic:first-child,
+.topic-group > .topic:first-child > :is(h3, h4):first-child,
+.topic-group > .topic:first-child > .keep-together:first-child > :is(h3, h4):first-child { margin-top: 0; }
+
+/* COLUMN BREAKS. A paragraph, list item, figure, table or callout is never
+   cut by the gutter. Chrome's balancer drops `break-after: avoid` when it
+   gets in the way, so it is only a hint: what keeps a heading off a column's
+   foot is a .keep-together holding the heading and its first block. */
+p, li, figure, table, .table-scroll, .keep-together, .callout, .grid-wrapper {
+  break-inside: avoid;
+}
+h2, h3, h4, h5, h6 { break-after: avoid; }
+/* a lead-in ending in ":" stays with what it introduces */
+:has(+ p > .menu-path:only-child) { break-after: avoid; }
+@container (min-width: 63rem) {
+  .column-end { break-after: column; }
+}
+
+/* Figure rows: the max stays indefinite, or auto-fit counts its tracks off
+   it and stacks one figure per row in a narrow column. */
+.grid-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(8em, 100%), 1fr));
+  gap: 1em;
+}
+.grid-wrapper img { width: 100%; }
+
+/* TABLES */
+.table-scroll { overflow-x: auto; margin-bottom: 1em; }
+.doc-table { width: 100%; border-collapse: collapse; font-size: 0.92em; }
+.doc-table th, .doc-table td {
+  padding: 0.4em 0.6em;
+  text-align: left;
+  vertical-align: top;
+  border: 1px solid var(--rule);
+}
+.doc-table thead th { background: var(--accent); color: #fff; }
+
+.callout {
+  background: var(--paper);
+  border-left: 4px solid var(--accent);
+  padding: 0.7em 1em;
+  margin-bottom: 1em;
+}
+.callout > :last-child { margin-bottom: 0; }
+
+@media (max-width: 900px) {
+  .flex-container { flex-direction: column; padding-left: 0; }
+  .half-container { padding: 0 1em; }
+  nav { display: none; }
+  main, footer { margin: 0 auto; }
+  footer { padding: 1.6em 1em; }
+  #toc-mobile { display: block; }
+  /* a diagram with small labels scrolls instead of shrinking */
+  .wide-figure { overflow-x: auto; }
+  .wide-figure img { min-width: 700px; }
+}
+/* 901, not 900: at exactly 900px both queries match and the mobile TOC
+   would vanish together with the nav */
+@media (min-width: 901px) { #toc-mobile { display: none; } }
+
+/* ---- brand: masthead, heading treatment, callouts, from this manual ---- */
+
+#side-nav h3 { font-weight: 700; text-transform: uppercase; }
+#side-nav h4 { margin-top: 0.6em; }
+
+/* MASTHEAD: the cover's wordmark on its black ground, the family photo beside it */
+#masthead { display: flex; align-items: stretch; margin-bottom: 2.5em; background: var(--accent); }
+#masthead .cover {
+  flex: 1 1 auto;
+  color: #fff;
+  padding: 1.5em 2.5em 1.8em;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1em;
+}
+#masthead h1 { margin: 0; }
+#masthead h1 img { width: min(100%, 30em); margin: 0; display: block; }
+#masthead .doc-title { font-family: var(--head-font); font-weight: 700; font-size: 1.6em; text-transform: uppercase; text-align: right; margin: 0; }
+#masthead .subtitle { text-align: right; margin: 0; }
+#masthead .rev { font-size: 0.85em; color: #cecdcd; text-align: right; margin: 0; }
+#masthead .photo { flex: 0 0 auto; display: flex; }
+#masthead .photo img { width: 20em; margin: 0; object-fit: cover; }
+
+/* HEADINGS: page title light grey condensed; sub-heads condensed bold */
+h2 { font-weight: 300; font-size: 2.8em; color: var(--muted); margin-bottom: 0.5em; }
+h3 { font-weight: 700; font-size: 1.9em; margin: 0.6em 0 0.4em; }
+h4 { font-weight: 700; font-size: 1.45em; margin: 0.6em 0 0.35em; }
+h5 { font-weight: 700; font-size: 1.15em; margin: 0.6em 0 0.3em; }
+.topic.level-3 { margin-top: 1.5em; }
+
+/* CALLOUTS: the online manual tells its panels apart by colour alone:
+   note violet, tip/shortcut green, caution/important amber, info blue */
+.callout { font-size: 0.95em; }
+.callout.note { background: #f1ebf6; border-left-color: #7f3f97; }
+.callout.tip { background: #eaf6ec; border-left-color: #1f9a2e; }
+.callout.warning { background: #fdf4e3; border-left-color: #d89a1c; }
+.callout.info { background: #e8f1fb; border-left-color: #2f74c0; }
+.callout p { margin-bottom: 0.4em; }
+
+/* on-screen buttons the copy names, set as text in the button's own colours */
+.ui-btn {
+  display: inline-block;
+  font-size: 0.85em;
+  line-height: 1.3;
+  padding: 0.05em 0.55em;
+  border-radius: 0.3em;
+  background: #3a3a3a;
+  color: #fff;
+  white-space: nowrap;
+}
+.ui-btn.go { background: #1f9a2e; }
+/* the online manual's black XL badge marking Stadium XL-only features */
+.xl {
+  display: inline-block;
+  font-family: var(--head-font);
+  font-weight: 700;
+  font-size: 0.8em;
+  line-height: 1.2;
+  padding: 0 0.35em;
+  border-radius: 0.25em;
+  background: #000;
+  color: #fff;
+}
+/* hardware and touchscreen buttons named mid-sentence */
+img.icon { display: inline; height: 1.7em; width: auto; margin: 0 0.1em; vertical-align: middle; }
+
+/* touchscreen screenshots and diagrams keep a readable size, centred */
+figure { text-align: center; }
+figure img { display: block; margin: 0 auto 0.4em; }
+figure.screen img { width: min(100%, 30em); }
+figure.diagram img { width: min(100%, 40em); }
+figcaption { font-size: 0.9em; color: var(--muted); }
+
+.doc-table thead th { background: #d1d3d4; color: var(--ink); font-weight: 700; }
+.doc-table th, .doc-table td { border: 0; border-bottom: 1px solid #808285; }
+.doc-table tbody th { font-weight: 700; white-space: nowrap; }
+.doc-table td p { margin: 0 0 0.4em; }
+.doc-table td p:last-child { margin-bottom: 0; }
+
+ol.steps { padding-left: 1.8em; }
+ol.steps > li { margin-bottom: 0.9em; }
+ol.steps > li::marker { font-weight: 700; }
+ol.steps ul { margin-top: 0.4em; }
+
+.doc-update { background: #f1f1f2; border-left: 4px solid var(--accent); padding: 0.8em 1.1em; margin-bottom: 1em; }
+footer { font-size: 0.82em; color: #58595b; border-top: 1px solid var(--rule); }
+
+/* the purple numbered badges of the online manual's callouts and setup steps */
+.num {
+  display: inline-block;
+  min-width: 1.45em;
+  height: 1.45em;
+  padding: 0 0.3em;
+  border-radius: 0.75em;
+  background: #7f3f97;
+  color: #fff;
+  font-family: var(--head-font);
+  font-weight: 700;
+  font-size: 0.85em;
+  line-height: 1.45em;
+  text-align: center;
+  vertical-align: 0.1em;
+}
+ul.parts { list-style: none; padding-left: 0; }
+ul.parts > li { margin-bottom: 0.9em; }
+ul.parts > li > p { margin-bottom: 0.35em; }
+ul.parts > li > ul { margin-top: 0; }
+ul.parts .callout { margin-top: 0.4em; }
+
+/* an XL and a Floor figure side by side; a comparison grid spans the columns */
+.figure-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); gap: 1em 2em; align-items: end; }
+/* small figures keep their own size, as the source shows them */
+.figure-pair img { width: auto; }
+.span { column-span: all; }
+.screen-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr)); gap: 1em 1.5em; }
+.screen-grid img { width: 100%; }
+figure.wide img { width: min(100%, 48em); }
+img.photo-sm { width: min(100%, 16em); }
+img.icon.wide { height: 1.5em; }
+img.icon.tall { height: 3em; }
+figure.video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+a.zoom { cursor: zoom-in; }
+#zoom { outline: none; padding: 0; border: 0; background: none; max-width: 96vw; max-height: 96vh; cursor: zoom-out; }
+#zoom::backdrop { background: rgb(0 0 0 / 0.8); }
+#zoom img { display: block; max-width: 96vw; max-height: 96vh; width: auto; height: auto; background: #fff; }
+.topic.level-5 { margin-top: 0.5em; }
+.doc-table th[scope="rowgroup"] { vertical-align: top; text-align: right; }
+#toc-mobile ul { padding-left: 1.2em; }
+ol > li > ul { list-style-type: disc; }
+ol > li > ul ul { list-style-type: circle; }
+/* step labels and named LED colours coloured like their cables and LEDs in the source;
+   the source's yellow is darkened to stay legible on white */
+.c-green { color: #2a9466; }
+.c-blue { color: #2f7de0; }
+.c-red { color: #e5432a; }
+.c-purple { color: #6554c0; }
+.c-teal { color: #0098b5; }
+.c-yellow { color: #b38600; }
+
+@media (max-width: 900px) {
+  .doc-table tbody th { white-space: normal; }
+  #masthead { flex-direction: column; }
+  #masthead .photo img { width: 100%; max-height: 22em; }
+}
