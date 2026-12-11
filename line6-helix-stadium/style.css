@@ -203,11 +203,12 @@ h5 { font-weight: 700; font-size: 1.15em; margin: 0.6em 0 0.3em; }
 /* hardware and touchscreen buttons named mid-sentence */
 img.icon { display: inline; height: 1.7em; width: auto; margin: 0 0.1em; vertical-align: middle; max-width: calc(100% - 0.6em); object-fit: contain; }
 
-/* touchscreen screenshots and diagrams keep a readable size, centred */
+/* touchscreen screenshots and diagrams keep a readable size, centred, never
+   wider than the file: the source's screenshots are small and blur when upscaled */
 figure { text-align: center; }
 figure img { display: block; margin: 0 auto 0.4em; }
-figure.screen img { width: min(100%, 30em); }
-figure.diagram img { width: min(100%, 40em); }
+figure.screen img { max-width: min(100%, 30em); }
+figure.diagram img { max-width: min(100%, 40em); }
 figcaption { font-size: 0.9em; color: var(--muted); }
 
 .doc-table thead th { background: #d1d3d4; color: var(--ink); font-weight: 700; }
@@ -255,9 +256,9 @@ ul.parts .callout { margin-top: 0.4em; }
 .figure-pair img { width: auto; }
 .span { column-span: all; }
 .screen-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr)); gap: 1em 1.5em; }
-.screen-grid img { width: 100%; }
-figure.wide img { width: min(100%, 48em); }
-img.photo-sm { width: min(100%, 16em); }
+.screen-grid img { max-width: 100%; }
+figure.wide img { max-width: min(100%, 48em); }
+img.photo-sm { max-width: min(100%, 16em); }
 img.icon.wide { height: 1.5em; }
 img.icon.tall { height: 3em; }
 figure.video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
