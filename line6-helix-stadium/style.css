@@ -201,7 +201,7 @@ h5 { font-weight: 700; font-size: 1.15em; margin: 0.6em 0 0.3em; }
   color: #fff;
 }
 /* hardware and touchscreen buttons named mid-sentence */
-img.icon { display: inline; height: 1.7em; width: auto; margin: 0 0.1em; vertical-align: middle; }
+img.icon { display: inline; height: 1.7em; width: auto; margin: 0 0.1em; vertical-align: middle; max-width: calc(100% - 0.6em); object-fit: contain; }
 
 /* touchscreen screenshots and diagrams keep a readable size, centred */
 figure { text-align: center; }
@@ -213,6 +213,8 @@ figcaption { font-size: 0.9em; color: var(--muted); }
 .doc-table thead th { background: #d1d3d4; color: var(--ink); font-weight: 700; }
 .doc-table th, .doc-table td { border: 0; border-bottom: 1px solid #808285; }
 .doc-table tbody th { font-weight: 700; white-space: nowrap; }
+/* row heads that carry a condition ("when Command is set to …") wrap instead */
+.doc-table.wrap-th tbody th { white-space: normal; min-width: 8em; }
 .doc-table td p { margin: 0 0 0.4em; }
 .doc-table td p:last-child { margin-bottom: 0; }
 
@@ -244,6 +246,7 @@ ul.parts { list-style: none; padding-left: 0; }
 ul.parts > li { margin-bottom: 0.9em; }
 ul.parts > li > p { margin-bottom: 0.35em; }
 ul.parts > li > ul { margin-top: 0; }
+ul.parts ul ul { list-style-type: circle; }
 ul.parts .callout { margin-top: 0.4em; }
 
 /* an XL and a Floor figure side by side; a comparison grid spans the columns */
@@ -268,11 +271,11 @@ a.zoom { cursor: zoom-in; }
 ol > li > ul { list-style-type: disc; }
 ol > li > ul ul { list-style-type: circle; }
 /* step labels and named LED colours coloured like their cables and LEDs in the source;
-   the source's yellow is darkened to stay legible on white */
+   the source's yellow and purple are darkened to stay legible on white */
 .c-green { color: #2a9466; }
 .c-blue { color: #2f7de0; }
 .c-red { color: #e5432a; }
-.c-purple { color: #6554c0; }
+.c-purple { color: #a3478c; }
 .c-teal { color: #0098b5; }
 .c-yellow { color: #b38600; }
 
@@ -281,3 +284,8 @@ ol > li > ul ul { list-style-type: circle; }
   #masthead { flex-direction: column; }
   #masthead .photo img { width: 100%; max-height: 22em; }
 }
+
+/* the clone screens' amber "I Understand" button */
+.ui-btn.caution { background: #e5a800; color: var(--ink); }
+/* the clone screens' red Discard and Exit buttons */
+.ui-btn.stop { background: #b3261e; }
