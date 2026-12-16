@@ -155,6 +155,12 @@ own memory of what you chose. Whatever the earlier job decided is either
 written down beside the page or has to be derived from the PDFs again before
 anything can be called wrong. Establish which before reporting a defect.
 
+For a newer revision, diff the old source's text against the new one and edit
+only what changed. Check each change against `copy-changes.md` first: a typo
+fixed here stays fixed, a row the maker has since corrected goes, and a
+conflict between sources is rechecked. A `<slug>/source/README.md`, where one
+exists, has that page's own update steps.
+
 - **Pick a device:** check the root `catalog.yaml`. A device listed there
   with no card in the root `index.html` is unprocessed; take ONE unprocessed device — one session, one device.
 - **Download official manuals:** find the latest official PDFs for this exact
@@ -181,7 +187,11 @@ anything can be called wrong. Establish which before reporting a defect.
   base page and the rest fold in (conventions → "Multiple PDFs"); a newer
   quick start doesn't outrank an older full manual.
 - No PDF at all → compile the page from the maker's site and say so in a
-  `.doc-update` banner (conventions → "Multiple PDFs", step 4).
+  `.doc-update` banner (conventions → "Multiple PDFs", step 4). A complete
+  online manual there is a source on a par with a PDF: keep its outline, order
+  and wording. Look for a Markdown version (`llms.txt`, `.md` addresses)
+  before parsing HTML, and save the text the page was built from in
+  `<slug>/source/`: the maker overwrites the original.
 - Target directory: `<brand>-<model>[-<variant>]/`, kebab-case, always in that
   order whatever the maker's wording. `model` is the core name without the
   effect-type word (`compressor`, `overdrive`, `delay`, `pedal`); `variant` is
@@ -490,6 +500,7 @@ section it illustrates.
   Images/            figures used by the page
   <original>.pdf     keep every source PDF alongside
   copy-changes.md    every departure from the print, and where each PDF came from
+  source/            text of an online manual the page was built from
   index-<year>.html  older revision, when folding in a newer one
 ```
 
@@ -541,7 +552,9 @@ input it can't parse reports everything as wrong, or nothing at all, and
 either reads as a verdict. Give it an independent source instead: a PDF with
 no text layer gets an OCR'd copy of its 300-dpi renders for `check_copy.py`
 (`tesseract p-N.png _cctmp.<slug>/ocr-pN -l eng --psm 4 pdf`, one per page),
-its misreads (9↔S, 3PDT↔SPDT, O↔Q, I↔l) settled against the render.
+its misreads (9↔S, 3PDT↔SPDT, O↔Q, I↔l) settled against the render. A check
+script written for the job gets a test: it has to catch an error planted in a
+copy of the page.
 
 A scan over the copy has to reach the short text too. A length threshold
 picked to hold the noise down cuts out headings, captions and labels — the
@@ -633,7 +646,7 @@ findings share one cause (a heading outside its `.keep-together`, a missing
   can it see a typo copied from the print: verbatim text is found in the PDF
   and passes.
 - **Copy proofread**, one text-only subagent over the whole page, launched
-  alongside the reviewers. It reads `copy-changes.md` first, then compares the
+  with the reviewers that follow the pilot. It reads `copy-changes.md` first, then compares the
   page text with `pdftotext -layout` section by section — omissions,
   duplicates, every number, unit and direction, each `#fig-N` link against
   its caption — and proofreads the page copy for what step 4 says to fix:
@@ -651,7 +664,10 @@ findings share one cause (a heading outside its `.keep-together`, a missing
   HX One reviewer read 179 images in one context, hit 270K, burned 33M
   tokens and ran into the session limit without returning a report. So:
   - Split the sections into groups of about 6–8 PDF pages, one reviewer per
-    group, launched together in one response. Give each its sections, their
+    group. Launch the heaviest group first as a pilot: a bad cut repeats in
+    every reviewer, and the pilot shows it at the cost of one. If it finishes
+    its lines within its image budget and under 200K tokens of context, launch
+    the rest together in one response; if not, re-cut the groups first. Give each its sections, their
     PDF page indexes, its segment files from `w1400-map.txt` and
     `w390-map.txt` (a section runs until the segment where the next one
     starts), the page, `copy-changes.md`, the `check_copy.py` output and
