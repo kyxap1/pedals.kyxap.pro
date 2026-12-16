@@ -290,3 +290,6 @@ ol > li > ul ul { list-style-type: circle; }
 .ui-btn.caution { background: #e5a800; color: var(--ink); }
 /* the clone screens' red Discard and Exit buttons */
 .ui-btn.stop { background: #b3261e; }
+/* Green Room's amber-outlined Buy button */
+.ui-btn.buy { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 0.12em #e5a800; }
+figure video { display: block; max-width: min(100%, 40em); height: auto; margin: 0 auto 0.4em; }

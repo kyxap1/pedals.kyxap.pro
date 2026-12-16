@@ -2,9 +2,10 @@
 
 ## Sources
 
-- Line 6 online Helix Stadium Owner's Manual, https://manuals.line6.com/en/helix-stadium/live
-  (Scroll Sites on Confluence), Rev. E – Firmware v1.4.1, crawled 2026-12-10. No PDF owner's manual exists;
+- Line 6 online Helix Stadium Owner's Manual, https://manuals.line6.com/en/helix-stadium/v1.5
+  (Scroll Sites on Confluence), Rev. F – Firmware v1.5.0, crawled 2026-12-15. No PDF owner's manual exists;
   line6.com/support/manuals offers only "View Online" for it.
+- The cover page's Supplier's Declaration of Conformity, FCC statement, trademark notices and serial-number note are not reproduced; the page keeps the copyright line and the revision in its footer.
 - Masthead wordmark and family photo: the online manual's own cover page.
 - Each heading carries `data-src="<online page slug>#<anchor>"`, the place it was taken from; `source/` holds the
   text snapshot the page was built from, for diffing against a later revision.
@@ -36,6 +37,9 @@ The online manual contradicts itself in these places. The true value can't be to
 - Favorite file extension: ".hls" in one tip, ".hsf" in another.
 - Setlist file extension: ".hss" in one place, ".hsf" in another.
 - The looper file is "loopData.dat" and "looperData.dat" in the same step.
+- NEXUS I/O Expansion Units: the Expand D10 cable is a Cat6 network cable (included) in the Rear Panel item and the L6 LINK and Optical steps, and "the included Cat5 Ethernet cable" in the Variax and AES/EBU steps.
+- Showcase Song tracks: the NEXUS page lets Tracks 1-8 go out individually to a Send, AES/EBU or Optical output; Global Settings > Songs > Track Direct Out offers only Sends and Optical outputs.
+- Model List: the 8x8 Ampeg VB-88 and 1x12 Ampeg SVT-112AV have the subcategory Bass but stand in the GUITAR CAB MODELS table.
 
 ## Departures
 
@@ -86,9 +90,8 @@ The online manual contradicts itself in these places. The true value can't be to
 | Tuner, step 2 | Needle / Strobe button images | set as text buttons (Throughout rule on pictured buttons) |
 | Tuner settings, Tuner Trails | … and the Aux/Return input continue when … | … continues when … |
 | Tuner, settings | expand label "Click to show Tuner settings..."; Tempo panel "Click here to show Global Settings Tempo/Click settings..." | dropped; tables shown open (Throughout rule) |
-| The Blocks, New for 1.4 tip | Marshall®JMP 1959 | Marshall® JMP 1959 (space added) |
 | The Blocks, Helix Stadium Model List | embedded frame of line6.com/helix-stadium-models | its model tables, header line and two footnotes transcribed; model icons and the page's marketing intro not reproduced |
-| Amps and Preamps, intro | capture a "Clone" of any physical amplifer | … amplifier |
+| The Blocks, Model List, 2x15 Brute and 6x10 Cali Power | Electo-Voice | Electro-Voice |
 | Amps and Preamps, Selecting an Amp, caption | Model List >Gallery View | Model List > Gallery View |
 | Cabs and Cab IRs, Cab > Focus View item 4 | Tap to set the preferred mic angle—0° or 45° | … 0° or 45°. (full stop added) |
 | Cabs and Cab IRs, Cab Parameters, Bypass | **Tap**[icon]**in the inspector** | spaces added around the icon |
@@ -112,13 +115,12 @@ The online manual contradicts itself in these places. The true value can't be to
 | Split > Dynamic, Threshold | the signal level above which gets routed to Path B | … above which the signal gets routed … |
 | FX Loop > Send/Return | should be set to 0.0dB | 0.0 dB |
 | Favorites, Adding a Favorite | currently-selected | currently selected |
-| Favorites, Managing | Cancel: Exit the list. | Cancel: Exits … (as the other items) |
+| Favorites, Managing | Cancel: Exit the dialog without creating a favorite. | Cancel: Exits … (as the other items) |
 | Favorites, Managing | (… Favorites root directory) | full stop added |
 | U.S. Registered Trademarks | 5150 and EVH are registered trademarks EVH Brands, LLC; Aguilar is a registered trademark David Boonshoft | … trademarks of EVH Brands …; … trademark of David Boonshoft |
 | U.S. Registered Trademarks | Epiphani | Epifani (the brand's spelling, as in the Model List) |
 | U.S. Registered Trademarks | Rover … DBA | Royer (the microphone maker) |
 | U.S. Registered Trademarks | EBS is a registered trademark according of EBS Holding; Trainwreck … trademark of of Scott Alan Fischer | … trademark of EBS Holding; … trademark of Scott Alan Fischer |
-| Importing Helix Stadium Native presets, Important | MIDI CC Assigments | Assignments |
 | The Preset List, Manage Setlists | See Setlists**for details. | space added after the link |
 | Managing Presets, Delete Presets | (USER PRESETS folder only):***Permanently* | space added |
 | Managing Presets / Setlists / Templates, drag icon (3) | [drag icon]**and move it** | space added after the icon |
@@ -128,7 +130,6 @@ The online manual contradicts itself in these places. The true value can't be to
 | Preset Info, step 4 | picture of the Done button | text button (Throughout rule) |
 | Preset Clips, Auto Stop | **Off**,the clip | **Off**, the clip |
 | Throughout | pictures of the Save, Save as New, Overwrite, Add New, New Preset, Save Template and Done buttons | text buttons (Throughout rule); Overwrite uses .ui-btn.stop from blocks-2.css |
-| Creating and Editing Tones, intro | tones on Helix Stadiium | Helix Stadium |
 | Add Some Effects, step 1 | **Following the procedure from step** [1] **, use** | … step 1, use … (stray space before the comma dropped) |
 | Add Some Effects, mono/stereo tip | Tap the mono symbol to the right of the Cosmos Delay model name | … Cosmos Echo model name (the model the tip names twice) |
 | Select a Block | **tap a block to select it.****Alternatively** | space added |
@@ -143,18 +144,16 @@ The online manual contradicts itself in these places. The true value can't be to
 | Bypass/Control screen, Auto Engage delay | Determines how long Helix waits | … how long Helix Stadium waits |
 | XY Controller | XY Controller if meant for real time control | … is meant for real-time control |
 | XY Controller, Rubber Band | stays where you left, tap | … where you left it, tap |
-| External Pedal, Control Features | drums, switches, drum trigger | … drum triggers (as in the sentence before) |
-| External Pedal, Control Features | Helix Stadium X L | Helix Stadium XL |
+| External Pedal, Control Features | switches, drum trigger, Variax guitar Volume/Tone knobs | … drum triggers (as in the sentence before) |
 | External Pedal, Automatic Expression Assignment | split a single pedal between EXP 2 and EXP 2 control | … between EXP 1 and EXP 2 control |
 | External Pedal, Automatic Expression Assignment | Bypass is automatically assigned to EXP Toggle (no full stop) | full stop added |
 | External Pedal, Automatic Expression Assignment | Bypass is automatically to assigned to EXP Toggle | … automatically assigned … (stray "to" dropped) |
 | External Pedal, About TS and TRS | the controller you are connecting ot the jack | … to the jack |
 | External Pedal, Dual Controller Setup | of EXP 1 and XP 2 | … EXP 2 |
 | Snapshots, Snapshot Panel | (… as you last left them. -), (… the preset was last saved. -) | stray dashes dropped |
-| Snapshots, Using Snapshots | In Combo Footswitch Mode, Press | … press |
+| Snapshots, Using Snapshots | From Preset or Combo Footswitch Mode, **Press FS1 (Bank Up) … together** | … **press** FS1 … (mid-sentence capital) |
 | Snapshots, What Can Snapshots Store? | every block's on/off state - | … state. |
 | Bypass/Control and Snapshots, Done | picture of the Done button | text button (Throughout rule) |
-| Model List, cab tables | Electo-Voice® EVM speakers (two rows) | Electro-Voice |
 | Clones, Clone Parameters link | link to amp-blocks#2d67926c… (no such anchor in the source) | anchor to Common Amp and Preamp Parameters |
 | Amps and Preamps, Tip | link to building-and-editing-tones#cd901ca7… (no such anchor) | anchor to Use the Parameter Panel |
 | Cab Parameters, Mic | "see Cab Mics", link to cab-blocks#cab-mic-models (no such anchor or heading) | anchor to the Helix Stadium Model List, which holds the mic tables |
@@ -181,7 +180,7 @@ The online manual contradicts itself in these places. The true value can't be to
 | Flags, Song Flag Automation | panel holding its own heading, followed by an empty panel | ordinary sub-section (Throughout rule) |
 | Flags, Flag Controls, 2 Flag List Button | [Flag List]section | Flag List section (space added) |
 | Flags, Flag Controls, 3 Start Flag | a Start flag, which you can set the song's initial tempo | a Start flag, with which you can set … |
-| Flags, Marker Flag, Setlist/Preset/Snapshot | Turning **Recall Preset at Marker** automatically fills …; every marker's Recall Preset at Marker | Turning **Recalls Preset At Marker** on automatically fills …; every marker's Recalls Preset At Marker (the parameter's name in the row above; "on" added) |
+| Flags, Marker Flag, Setlist/Preset/Snapshot | Turning **Recall Preset at Marker** automatically fills … | Turning **Recall Preset at Marker** on automatically fills … ("on" added; the parameter itself is listed as "Marker Recalls Preset") |
 | Flags, Ext Amp Flag, Important | Send Ext Amp commands utilize "short-to-sleeve" footswitch inputs | Ext Amp commands utilize … |
 | Flags, Ext Amp Flag, Note | XL icon images after Control C (Tip) and Control D (Ring) | XL text badges (Throughout rule; a second copy of the icon file) |
 | Flags, MIDI Flag table | Note row label in one cell with five empty cells below it | Note spans its six rows |
@@ -199,24 +198,69 @@ The online manual contradicts itself in these places. The true value can't be to
 | MIDI, Preset and Snapshot Recall, step 1 | (below right).The small text | (below right). The small text |
 | MIDI, Bank and Program Change List | the second header row (1A-128D, 0-511, 1-512) printed as a body row | set as the table's second header row |
 | MIDI, Transport Control | the above MID CCs | the above MIDI CCs |
-| MIDI, Matrix Mixer CCs | **Pan** rCCs respond | **Pan** CCs respond |
 | MIDI, MIDI Clock, Send MIDI Clock | link text with a leading space | space dropped |
-| Helix Stadium Application, Connect to your Stadium Device | via Wf-Fi or USB | via Wi-Fi or USB |
 | Helix Stadium Application, Update Notification | info panel holding its own headings (Application and Firmware Update Notification, Updating the Application, Updating the Device Firmware) | ordinary sub-sections (Throughout rule) |
-| Helix Stadium Application, Update Notification | If you new versions are available | If new versions are available |
-| Helix Stadium Application, Updating the Helix Device Firmware | firmware updates can also performed | firmware updates can also be performed |
 | Helix Stadium Application, Managing the App-To-Device Connection | USB notes nested in an empty list item | one plain list |
 | Helix Stadium Application, Main Application Window, item 2 | link anchor #app=global-eq | #app-global-eq |
 | Helix Stadium Application, Main Application Window, item 3 | My **Account and Help** | **My Account and Help** |
 | Helix Stadium Application, Creating and Editing a Block Bypass Assignment | By default, the Set the block Action menu's | By default, the block Action menu's |
 | Helix Stadium Application, Command Center View, EXP tip | XL Only icon | XL badge |
 | Librarian View, Exporting Presets tip and Exporting Clone Files tip | by exporting directly the plugin's ... folder | by exporting directly to the plugin's ... folder |
-| Device Firmware Updates, step 5 | if you want exit the Update process | if you want to exit the Update process |
 | Maintenance, intro callout | Heix Stadium | Helix Stadium |
-| Maintenance, Creating a Backup | the Helix Native rear panel's microSD slot | the Helix Stadium rear panel's microSD slot |
+| Helix Stadium Maintenance, Maintenance screen, Firmware Version | item 9 | item 10, the number on the picture (it has no 9) |
 | Maintenance, Performing a Factory Reset | Helix Stadium logo at the page end | dropped (decorative) |
 | Global Settings > Switches/Pedals links throughout | link to global-settings#globals-switchespedals (no such anchor) or to the Global Settings page | anchor to Global Settings > Switches/Pedals |
 | Helix Stadium Application, Global EQ link | link to helix-stadium-edit-application#app=global-eq | anchor to The Global EQ View |
-| Throughout (one spelling per word) | onscreen (1), on-board (2), un-mute, re-ordering, stand-alone, sub-pages, preconfigured (2), Plug-in (3), plug-ins, multitrack/multi-stem, Quick-Save (2) | on-screen, onboard, unmute, reordering, standalone, subpages, pre-configured, plugin, plugins, multi-track, Quicksave (the spelling used everywhere else on the page) |
+| Throughout (one spelling per word) | onscreen (1), on-board (3), un-mute, re-ordering, stand-alone, sub-pages, preconfigured (2), Plug-in (3), plug-ins, multitrack/multi-stem, Quick-Save (2) | on-screen, onboard, unmute, reordering, standalone, subpages, pre-configured, plugin, plugins, multi-track, Quicksave (the spelling used everywhere else on the page) |
 | Helix Stadium Application, Connecting | See Managing the App-to-Device Connection | … App-To-Device … (the heading's wording) |
 | Throughout (cross-reference links) | links naming a sub-heading (About Presets, Creating a New Preset, Creating Clones, DI Recording and Re-Amping, Footswitch Modes, Looper Commands, End Flag, Global Settings > Ins/Outs, XY Controller, Managing the App-To-Device Connection, …) aimed at the top of its page | aimed at the sub-heading the link names |
+| Amps and Preamps, Importing and exporting clones | see the Helix Stadium App Owner's Manual (link to the Confluence wiki) | see the Librarian View section (the owner's manual's sections are on this page) |
+| Throughout, links to the Helix Stadium Application Owner's Manual | links to ygg-manuals.atlassian.net pages (The Librarian View, Welcome, Creating Showcase Songs, the manual's front page); "Helix Stadium Application Owner's Manual" | anchors on this page: Librarian View, Managing the App-To-Device Connection, Helix Stadium Application; where the manual's title was the link text, it reads "Helix Stadium Application page" or "Librarian View" |
+| Presets, Preset Librarian | Also, see the Helix Stadium Application Owner's Manual for details on its Preset Librarian. | see Librarian View for details on its Preset Librarian |
+| Presets, Marketplace presets | Premium Helix, HX, and Helix Stadium premium presets | … Helix Stadium presets (repeated "premium") |
+| Quick Start, Tip footnote | Helix Native plugin (second occurrence) | Helix Stadium Native plugin |
+| Bypass/Control, Tip | You can by using the Helix Stadium application's Controller Assignment Panel | You can do so by using … (words missing) |
+| Cabs and Cab IRs, Importing IRs | Helix Stadium Impulse Response (.hsir), and Helix Stadium Impulse Response (.hir) | … and Helix Impulse Response (.hir) (the source gives both extensions the same name) |
+| External Pedal, Control Features / Dual Controller Setup | Switches/Pedals Control A (Tip) | Switches/Pedals > Control A (Tip) (separator added) |
+| Inputs and Outputs, Optical outputs | expand the number of output channel to 16 total | … output channels … |
+| Global Settings > Ins/Outs, NEXUS note | See the 2nd table for NEXUS settings. | kept, with a link to the NEXUS section on "2nd table for NEXUS settings" |
+| Global Settings > NEXUS - Expand D10, headings and notes | Nexus Node - Expand D10; both Sample Rate change together; Trims the; IMPORTANT!; 48,kHz | NEXUS - Expand D10 (the page's name for it); both Sample Rates change together; trims the; Important!; 48kHz |
+| Global Settings > Preferences, Remote Access | See Helix Stadium Application Owner's Manual. | See Managing the App-To-Device Connection. (link to the section that holds the PIN steps) |
+| Song View, Creating a Song, Tip | For more detailed instructions, please see the Helix Stadium Application Owner's Manual (link to Creating Showcase Songs on the wiki) | … please see the Helix Stadium Application page (no such section is on this page) |
+| Quick Start, Glossary, Showcase | Showcase™ | Showcase® (the mark used everywhere else in the manual) |
+| Song View, Where Do I Start? | tempo sync not only Helix Stadium's effects, but your time-based pedals | … not only for Helix Stadium's effects, but for your … |
+| Song View, New Song window controls | callouts 1-9 in the text, Transfer Button numbered 9; the picture's callouts run 1-10 (9 = the Split single track toggle, 10 = Transfer) | Transfer Button numbered 10; a Split Single Track item 9 added from the Creating a Song text ("Split single track into 5 tracks/stems") |
+| Helix Stadium Application, Main Application Window, item 2 | **Select the View displayed in the app.** | dropped; it repeats the item's own sentence ("Selects the main Views displayed in the app.") |
+| Helix Stadium Application, Main Application Window, item 3 | My Account: … account icon (no full stop); receiving update alerts, performing updates, and (sentence breaks off); a pop-up automatically; section of app window; curent | … account icon.; receiving update alerts and performing updates.; pop up automatically; section of the app window; current |
+| Helix Stadium Application, Edit Panel Mouse & Key Modifier Shortcuts | a panel nested in the Edit Block settings item, before the rest of "Editing Your Tones" | set as a sub-section after Editing Your Tones, with its three tables (On Any Type, Knob View, Slider View) as sub-headings |
+| Helix Stadium Application, Edit Panel Mouse & Key Modifier Shortcuts | the Edit Tab; regardless the mouse pointer position; wheel or trackpad are used; Adjust the parameter in fine value increments; 🖱️Use; headings ending in ":" | the Edit Panel; regardless of …; … is used; Adjusts …; 🖱️ Use; colon dropped |
+| Helix Stadium Application, Edit Panel Mouse & Key Modifier Shortcuts | two shortcuts in one cell (Mouse Wheel / Shift+Mouse Wheel or Shift+Trackpad drag), each with its own description | one row per shortcut; the keys of Option+Click (macOS) / Control+Click (Windows) on two lines |
+| Helix Stadium Application, Sliders or Knobs? | please expand the section below for details | please see Edit Panel Mouse & Key Modifier Shortcuts below for details (link; the panel is shown open) |
+| Helix Stadium Application, Controller Assignment Panel | Enable the Controller Assignments Panel button (twice); Right click; the menu's in the | … Controller Assignment Panel … (the heading's wording); Right-click; menus in the |
+| Helix Stadium Application, Home View figure | caption "The Helix Stadium application" | "The Home View screen - an Amp block is selected, showing its parameters" (the picture was replaced) |
+| Helix Stadium Application, Device Firmware Update dialog; Maintenance, Restoring a Backup | pictures of the Device tab and the Select a Backup File dialog with no caption | captions "The Device Firmware Update dialog" and "The Select a Backup File dialog" added |
+| Librarian View, Importing IR Files, Protected note | can be used only on your authorized Helix Stadium and Helix Stadium Native plugin | … authorized Helix Stadium device and … |
+| Maintenance, Creating a Backup | Log In to; Power Helix Stadium Off | log in to; Power Helix Stadium off (mid-sentence capitals) |
+| Maintenance, Creating a Backup | the list numbering restarts at 1 after the inserted steps | steps keep counting (start 5 and 6) |
+| Green Room View, Free, Paid, and Protected Assets | Assets are available either as Free or Paid Green Room, as determined … | … either as Free or Paid, as determined … |
+| Green Room View, Uploading Assets | Any individual file cannot be larger than 64mb | … 64 MB |
+| Green Room View, My Public Tab | currently set to Visibility>Public | … Visibility > Public |
+| Green Room View, Loading An Asset | your Browser app; Green Room online Library; … adds the IR(s) to your Stadium device's internal IR library (no full stop) | your browser app; Green Room Online Library; … library. |
+| Green Room View, Loading An Asset | the Load to Device / Library Only / Stadium IR list printed after the picture, as a list of its own | set inside the Get Free item it explains |
+| NEXUS I/O Expansion Units, Expand D10 | Line 6® Nexus™ Expand D10; The Nexus Expand D10 | NEXUS™ (as everywhere else on the page) |
+| NEXUS I/O Expansion Units, Expand D10 Rear Panel, item 4 | connect to the L6 LINK input to Line 6 Powercab 112+ or 212+ | … input of Line 6 Powercab … |
+| NEXUS I/O Expansion Units, Variax Settings | the guitar's on-board Model/Magnetic knob switch | onboard (one spelling per word) |
+| NEXUS I/O Expansion Units, Variax Settings, Variax Lock Control | changing the Variax guitar's Model Encoder knob automatically always resets all | … always resets all … |
+| NEXUS I/O Expansion Units, Variax and Variax Mags tables, Gate | Enables/disabled the Noise Gate. (2) | Enables or disables the Noise Gate. |
+| NEXUS I/O Expansion Units, Variax Settings, String 6 Low E | (All the following String 6-1 pitch adjustment settings are disabled when … "Off." | … "Off.") (closing parenthesis added) |
+| NEXUS I/O Expansion Units, Using the AES/EBU Output | Set the AES/EBU Sample Rate parameter to desired rate | … to the desired rate |
+| NEXUS I/O Expansion Units, Using the L6 LINK Output | L6 LINK Ouput; caption "Powercab Plus power speaker units" | Output; powered speaker units |
+| NEXUS I/O Expansion Units, Using the L6 LINK Output and Using the Optical Output | step lists restarting at 1 (L6 LINK steps 1-4, 1, 2; Optical steps 1, 2, 3, 3, 4, 5) | one count per procedure: L6 LINK 1-6, Optical 1-6 (start attributes) |
+| NEXUS I/O Expansion Units, Powercab Control Settings, DI Mic | these determine the determines the Powercab mic model … and the mic's its distance position | these determine the Powercab mic model … and the mic's distance position |
+| NEXUS I/O Expansion Units, Using the Optical Output | By connecting an 2nd Expand D10; "…used simultaneously" (no full stop); If you are to be using a 2nd; access its settings., and set | a 2nd; … simultaneously.; If you are using a 2nd; … its settings, and set |
+| NEXUS I/O Expansion Units, Output - D10 Optical table | Adjusts the left/right channel balance; … (0.0dB is unity) (no full stop, 2 cells) | full stops added |
+| NEXUS I/O Expansion Units, Using the AES/EBU Output | front-of-House | front-of-house |
+| NEXUS I/O Expansion Units, Variax Input | Click to Show/Hide the Input > D10 Variax and D10 Variax Mags Settings...; Click to Show/Hide the Output > D10 AES/L6 LINK Powercab Control Settings...; Click to Show/Hide the Powercab Hookup Configurations... | dropped; the panels are shown open (Throughout rule) |
+| NEXUS I/O Expansion Units and Global Settings, links | link text "Global Settings > NEXUS - Expand D10" (to the Global Settings page); "Command Center)" with the closing parenthesis inside the link | linked to Global Settings > NEXUS - Expand D10 on this page; the parenthesis moved outside the link |
+| Green Room View and NEXUS I/O Expansion Units, buttons | pictures of the Get Free, Buy, Load, Download and Select buttons | text buttons (Throughout rule); Buy has an amber outline |
+| Main Menu, Concierge | link "Welcome Concierge" to quick-start#concierge (no such anchor) | aimed at Completing the Welcome Steps |

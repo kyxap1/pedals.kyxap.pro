@@ -1,5 +1,4 @@
- Breadcrumbs
-# [] U.S. Registered Trademarks
+# U.S. Registered Trademarks
 All product names used in this document are trademarks of their respective owners and neither Yamaha Guitar Group nor Line 6 are associated or affiliated with them. These trademarks appear solely to identify products whose tones and sounds were studied by Line 6 during sound model development.
 5150 and EVH are registered trademarks EVH Brands, LLC.
 Acoustic is a registered trademark of GTRC Services, Inc.
@@ -9,7 +8,7 @@ Arbiter is a registered trademark of Sound City Amplification LLC.
 Ashly is a registered trademark of Ashly Audio, Inc.
 Audix is a registered trademark of Audix Corporation.
 Binson, Dytronics, LA-2A and Teletronix are registered trademarks of Universal Audio, Inc.
-Beyerdynamic is a registered trademark of Beyer Dynamic GmbH & Co. KG.
+Beyerdynamic is a registered trademark of Beyer Dynamic GmbH \& Co. KG.
 Bogner and Überschall are registered trademarks of Bogner Amplification.
 BOSS, Space Echo, and Roland are registered trademarks of Roland Corporation U.S.
 Carvin is a registered trademark of Carvin Corp.
@@ -39,7 +38,6 @@ Fulltone is a registered trademark of Fulltone Musical Products, Inc.
 Gallien-Krueger is a registered trademark of Gallien Technology, Inc.
 Gibson, Maestro, MESA/Boogie, Lone Star, PowerHouse, and Rectifier are registered trademarks of Gibson, Inc.
 Heil Sound is a registered trademark of Heil Sound Ltd.
- /
 Hiwatt is a registered trademark of 9574565 Canada Inc.
 Ibanez is a registered trademark of Hoshino, Inc.
 JBL is a registered trademark of Harman International Industries, Incorporated.
@@ -48,6 +46,7 @@ JHS Pedals is a registered trademark of JHS Pedals LLC.
 Keeley Electronics is a registered trademark of Keeley Electronics Incorporated.
 Klon is a registered trademark of Klon, LLC.
 Korg is a registered trademark of Korg, Inc.
+Lavoce is a registered trademark of Lavoce Co., LTD.
 Leslie is a registered trademark of Suzuki Musical Instrument Manufacturing Co. Ltd.
 Marshall is a registered trademark of Marshall Group AB.
 Matchless is a registered trademark of Matchless, LLC.
@@ -66,7 +65,7 @@ Pro Co is a registered trademark of Rapco International, Inc.
 Revv is a registered trademark of Revv Amplification Inc.
 RMC is a registered trademark of Richard McClish.
 Royer is a registered trademark of Bulldog Audio, Inc. DBA Rover Labs.
-Sennheiser is a registered trademark of Sennheiser Electronic GmbH & Co. KG.
+Sennheiser is a registered trademark of Sennheiser Electronic GmbH \& Co. KG.
 Shure is a registered trademark of Shure Inc.
 Silvertone is a registered trademark of Samick Music Corporation.
 Supro is a registered trademark of DAG Audio Group LLC.

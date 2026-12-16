@@ -1,32 +1,33 @@
- Breadcrumbs
-# [] Model List
+# Model List
 The Model List is the go-to screen for perusing, auditioning, and loading specific Amp, Cab, and Effect models to your preset. The list offers a logical hierarchical menu layout with model categories, subcategories, and individual models. A handy Search field is also included to help you easily find the right model.
-## [The-Model-List-Screen] The Model List Screen
--
-**Add a new block to your preset: **Within the Home - Edit screen, tap an empty location in a Path where you want to add a block. The Inspector displays the model categories. Tap the desired category to display the Model List.
-[[panel-content]]
-**Tip: **Once you’ve imported or created Amp, Preamp, or Distortion type **Clones**, they are also accessible from the Model List within each of these respective categories. Please see [**Selecting and Managing Clones**](/en/helix-stadium/live/selecting-and-managing-clones) for details.
--
-**Replace an existing block’s model:** Within the Home - Edit screen, tap to select the existing block. The Inspector displays the model parameters of the selected block. Tap the current model’s title at the top of the Inspector to display the Model List, which appears with the current category and model selected.
--
-**To exit the Model List: **Tap the Inspector header again, double-tap a model in the list, press the Lower Knob, or press the Home button. <IMG f567fa4c_ModelBrowser_Annotated.png 669x447 alt='ModelBrowser_Annotated.png'> The Model List - A Stereo Delay Model is Selected (Gallery View)
- <IMG 3ba9fffb_01.png 34x33 alt='Item 01'> **Model Search:** Tap in the Search field and type the name or type of Amp, Cab, or Effect you want. If the particular model you want is based on actual hardware, you can also typically enter the original brand name for your search. All filtered results appear in the center model column, separated by model type, as shown in the examples below. <IMG 64cb2cb7_ModelSearch.png 640x400 alt='ModelSearch.png'> Model Search - results when searching “Vibrato” offer Amp, Preamp, and Modulation Models [
-https://www.youtube.com/watch?v=nkIUcQzhrZc ](https://www.youtube.com/watch?v=nkIUcQzhrZc)
- <IMG 4a2c7abb_02.png 34x33 alt='Item 2'> **Model Categories:** Swipe up and down to scroll through the list of categories in the left column. Tap the desired category to select it and view its subcategories and models. Optionally, press while turning the Lower Knob to the right of the Main Display to quickly jump through the Model Subcategories.
-[[panel-content]]
-**Note:** The **Favorites** <IMG 1e8ebda5_2025-01-13_14-40-21.png 129x94 alt='Favorites button'> category allows you to add your custom-configured models to its list. Once added, you can select a Favorite just like any other model, but all your preferred parameter settings, bypass state, and controller assignments are already configured. See the [**Favorites**](/en/helix-stadium/live/favorites) page for details.
- <IMG 95c2e4fd_03.png 34x33 alt='Item 3'> **Subcategory Heading: **This heading indicates the sidebar’s currently selected subcategory. As you scroll vertically through models, the heading will remain visible at the top.
- <IMG 11f3b440_04.png 34x33 alt='Item 4'> **Models:** The list of models for the selected category is displayed in the middle column, divided into subcategories. Swipe up and down to scroll through the list of models and select the desired model by tapping on it once or turning the Lower Knob to the right of the Main Display. The selected model can be auditioned while the list is visible. Double-tap on a model to load it and exit to the Home - Edit screen. Or press the Lower Knob or the Home button <IMG 3f8f42c0_Button_Home.png 47x40 alt='Home button'> to return to the Home - Edit screen with the currently selected model loaded.
- <IMG 05e01137_05.png 34x33 alt='Item 5'> **Gallery/List View:** <IMG d5dd3aaf_List-Gallery%20View%20Button.png 129x30 alt='List-Gallery View Button'> Tap the right button to display the Model List in Gallery View with detailed images of the modeled devices (the default) or tap the left button for the List View. <IMG a1a466fb_Browser_Amp_Gallery.png 640x400 alt='Browser_Amp_Gallery.png'> Gallery View <IMG b422a639_Browser_Delay.png 640x400 alt='Browser_Delay.png'> List View
- <IMG 78aae39b_06.png 34x33 alt='Item 6'> **Sidebar Subcategories**: Tap the desired subcategory to display its list.
- <IMG d9f05fe6_07.png 34x33 alt='Item 7'> **Model Details:** “Based on” information displayed here provides additional details for the currently selected item.
- <IMG 5ba7d528_08.png 34x33 alt='Item 8'> **Focus Button:** The Focus button <IMG 9bd53170_FocusButton_Delay.png 59x59 alt='The Focus button'> appears in the Inspector, offering specific views and options depending on the current model. Refer to the [**Focus View**](/en/helix-stadium/live/the-focus-view) page for details.
- <IMG 29767b1b_09.png 34x33 alt='Item 9'> **Current Category, Model Name, and Subcategory:** <IMG c56c01fd_InspectorModelName.png 278x30 alt='Inspector Model Name'> The information about the currently selected model is displayed at the top of the Inspector. The model category symbol, model name, and model subcategory symbol are shown from left to right.
--
-**For Amp and Preamp models:** A Legacy <IMG c2b2cacd_Amp_LegacyIcon.png 38x38 alt='Amp Legacy'> symbol is displayed when a Legacy subcategory model is selected.
--
-**For Effect models:** A Mono <IMG a5624e20_MonoIcon.png 39x37 alt='Mono'> , Stereo <IMG 54466802_StereoIcon.png 39x38 alt='Stereo'> , or Legacy <IMG a984b4f4_LegacyIcon.png 38x39 alt='Legacy'> symbol is also displayed to indicate its subcategory type.
-[[panel-content]]
-**Tip:** Tap the Mono <IMG a5624e20_MonoIcon.png 39x37 alt='Mono'> or Stereo <IMG 54466802_StereoIcon.png 39x38 alt='Stereo'> symbol to quickly convert the existing effect model between mono and stereo, while retaining its edited parameter values—see [**Editing Blocks**](/en/helix-stadium/live/building-and-editing-tones#65a61de2-283c-4971-8ec3-a6913e5b263c).
- <IMG 7df6754a_10.png 34x33 alt='Item 10'> **Model Bypass:** Tap <IMG 602fcf4b_BypassButton.png 31x35 alt='BypassButton.png'> to toggle the selected model as bypassed (button is dimmed) or enabled (button is lit).
- <IMG 3426ca7e_11.png 34x33 alt='Item 11'> **Model Parameters:** The selected model’s parameters are displayed within the Inspector, as shown below. Just as in the Home - Edit screen, you can adjust any parameter by either turning the respective Knob 1~8 below the parameter or tapping on the screen’s parameter to use the pop-up [**Parameter Panel**](/en/helix-stadium/live/building-and-editing-tones#a40a6151-8ad3-457a-a0bc-e65f4bc8aa32). <IMG 3ee059a8_Delay_Parameters.png 640x103 alt='Delay_Parameters.png'> The selected model’s parameters are shown within the Inspector
+## The Model List Screen
+* **Add a new block to your preset:**Within the Home - Edit screen, tap an empty location in a Path where you want to add a block. The Inspector displays the model categories. Tap the desired category to display the Model List.
+**Tip:** Once you've imported or created Amp, Preamp, or Distortion type **Clones** , they are also accessible from the Model List within each of these respective categories. Please see [**Selecting and Managing Clones**](https://manuals.line6.com/en/helix-stadium/VERSION/selecting-and-managing-clones.md) for details.
+* **Replace an existing block's model:** Within the Home - Edit screen, tap to select the existing block. The Inspector displays the model parameters of the selected block. Tap the current model's title at the top of the Inspector to display the Model List, which appears with the current category and model selected.
+* **To exit the Model List:**Tap the Inspector header again, double-tap a model in the list, press the Lower Knob, or press the Home button.
+![ModelBrowser_Annotated.png](ModelBrowser_Annotated.png)
+The Model List - A Stereo Delay Model is Selected (Gallery View)
+![Item 01](01.png) **Model Search:** Tap in the Search field and type the name or type of Amp, Cab, or Effect you want. If the particular model you want is based on actual hardware, you can also typically enter the original brand name for your search. All filtered results appear in the center model column, separated by model type, as shown in the examples below.
+![ModelSearch.png](ModelSearch.png)
+Model Search - results when searching "Vibrato" offer Amp, Preamp, and Modulation Models
+<https://www.youtube.com/watch?v=nkIUcQzhrZc>
+![Item 2](02.png) **Model Categories:** Swipe up and down to scroll through the list of categories in the left column. Tap the desired category to select it and view its subcategories and models. Optionally, press while turning the Lower Knob to the right of the Main Display to quickly jump through the Model Subcategories.
+**Note:** The **Favorites** ![Favorites button](2025-01-13_14-40-21.png) category allows you to add your custom-configured models to its list. Once added, you can select a Favorite just like any other model, but all your preferred parameter settings, bypass state, and controller assignments are already configured. See the [**Favorites**](https://manuals.line6.com/en/helix-stadium/VERSION/favorites.md) page for details.
+![Item 3](03.png) **Subcategory Heading:**This heading indicates the sidebar's currently selected subcategory. As you scroll vertically through models, the heading will remain visible at the top.
+![Item 4](04.png) **Models:** The list of models for the selected category is displayed in the middle column, divided into subcategories. Swipe up and down to scroll through the list of models and select the desired model by tapping on it once or turning the Lower Knob to the right of the Main Display. The selected model can be auditioned while the list is visible. Double-tap on a model to load it and exit to the Home - Edit screen. Or press the Lower Knob or the Home button ![Home button](Button_Home.png) to return to the Home - Edit screen with the currently selected model loaded.
+![Item 5](05.png) **Gallery/List View:** ![List-Gallery View Button](List-Gallery View Button.png) Tap the right button to display the Model List in Gallery View with detailed images of the modeled devices (the default) or tap the left button for the List View.
+![Browser_Amp_Gallery.png](Browser_Amp_Gallery.png)
+Gallery View
+![Browser_Delay.png](Browser_Delay.png)
+List View
+![Item 6](06.png) **Sidebar Subcategories**: Tap the desired subcategory to display its list.
+![Item 7](07.png) **Model Details:** "Based on" information displayed here provides additional details for the currently selected item.
+![Item 8](08.png) **Focus Button:** The Focus button ![The Focus button](FocusButton_Delay.png) appears in the Inspector, offering specific views and options depending on the current model. Refer to the [**Focus View**](https://manuals.line6.com/en/helix-stadium/VERSION/the-focus-view.md) page for details.
+![Item 9](09.png) **Current Category, Model Name, and Subcategory:** ![Inspector Model Name](InspectorModelName.png) The information about the currently selected model is displayed at the top of the Inspector. The model category symbol, model name, and model subcategory symbol are shown from left to right.
+* **For Amp and Preamp models:** A Legacy ![Amp Legacy](Amp_LegacyIcon.png) symbol is displayed when a Legacy subcategory model is selected.
+* **For Effect models:** A Mono ![Mono](MonoIcon.png) , Stereo ![Stereo](StereoIcon.png) , or Legacy ![Legacy](LegacyIcon.png) symbol is also displayed to indicate its subcategory type.
+**Tip:** Tap the Mono ![Mono](MonoIcon.png) or Stereo ![Stereo](StereoIcon.png) symbol to quickly convert the existing effect model between mono and stereo, while retaining its edited parameter values---see [**Editing Blocks**](https://manuals.line6.com/en/helix-stadium/VERSION/building-and-editing-tones.md#65a61de2-283c-4971-8ec3-a6913e5b263c).
+![Item 10](10.png) **Model Bypass:** Tap ![BypassButton.png](BypassButton.png) to toggle the selected model as bypassed (button is dimmed) or enabled (button is lit).
+![Item 11](11.png) **Model Parameters:** The selected model's parameters are displayed within the Inspector, as shown below. Just as in the Home - Edit screen, you can adjust any parameter by either turning the respective Knob 1\~8 below the parameter or tapping on the screen's parameter to use the pop-up [**Parameter Panel**](https://manuals.line6.com/en/helix-stadium/VERSION/building-and-editing-tones.md#a40a6151-8ad3-457a-a0bc-e65f4bc8aa32).
+![Delay_Parameters.png](Delay_Parameters.png)
+The selected model's parameters are shown within the Inspector
